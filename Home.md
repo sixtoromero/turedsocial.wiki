@@ -33,3 +33,13 @@ Componentes Usados:
 * Servicios usados para home
 * * **posts.service.ts**
 * * * Como se puede observar este componente comparte el mismo servicio que el componente createposts.
+
+**### Importante**
+
+Las configuraciones a los accesos a las apis se encuentran en la carpeta environments que contiene lo siguiente:
+
+**apiURLgorest: 'https://gorest.co.in/public-api'**: Es la url de la api de gorest para el registro y consulta de usuarios y posts.
+**apiURL: 'http://localhost:53409/api'**: Es la api personal donde se encuentra la información del usuario como correo y clave, también es donde se registran los posts creados.
+**imgURL: 'http://localhost:53409/StaticFiles/Images/'**: es la ruta de las imagenes cargadas por el usuario, solo aplican para los nuevos posts.
+**token: '9964487d9d8e191eeb927af3f9f63658cd4cb8a4687c773213a2e595d32a7717'**: Es el token que habilita gorest.co.in
+

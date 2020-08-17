@@ -22,11 +22,14 @@ Componentes Usados:
 * * **users.service.ts**
 * * * Este servicio sólo me permite hacer el registro del usuario en https://gorest.co.in/public-api y en la base de datos del servicio propio la administración de usuarios y contraseñas.
 
+* ### **createposts**
+* * * En este componente se crean los posts del usuario permitiendo crear un título, un cuerpo y una imagen para ser publicados.
+* Servicios usados para createposts
+* * **posts.service.ts**
+* * * Este servicio me permite crear los posts tanto en https://gorest.co.in/public-api  y mi base de datos, para a sí llevar más fácilmente los post publicados por el usuario. También me consulta la información en ambos servicios.
 
-
-
-
-* * En este componente como su nombre lo indica, se creó para que el usuario pueda iniciar sesión en el sistema además de que pueda registrarse.
-
-
-Componentes que se desarrollaron en esta aplicación fueron los siguientes:
+* ### **home**
+* * * Este componente muestra la información de los posts que se han creado, en éste se encuentra el componente createposts.
+* Servicios usados para home
+* * **posts.service.ts**
+* * * Como se puede observar este componente comparte el mismo servicio que el componente createposts.

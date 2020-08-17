@@ -3,6 +3,9 @@ En esta página se dan las instrucciones de como fue desarrollado la aplicación
 **Versión de Angular usada:**
 10.0.9
 
+Nota: no olvidar ejecutar el comando 
+´npm install´
+
 Componentes Usados:
 * [PRIMENG](https://www.primefaces.org/primeng/showcase/#/setup)
 * * Utilicé todas estas librerías para hacer uso de los panel, button, toas y entre otras cosas.

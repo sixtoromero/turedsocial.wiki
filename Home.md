@@ -15,7 +15,15 @@ Componentes Usados:
 
 **Componentes creados:**
 * login
-* * 
+* * Componente que me permite iniciar sesión en la aplicación a sí como también registrarme.
+* Servicios usados para el Login
+* * **auth.service.ts**
+* * * Sólo se encarga de hacer la petición para la ejecución del Login. Este servicio en su constructor inicializa un BehaviorSubject que es el encargado de validar si un usuario ya inicio sesión o no. el servicio también cuenta con otro método que es para cerrar la sesión terminando el BehaviorSubject y borrando la sesión del usuario del LocalStorage.
+* * **users.service.ts**
+* * * Este servicio sólo me permite hacer el registro del usuario en https://gorest.co.in/public-api y en la base de datos del servicio propio la administración de usuarios y contraseñas.
+
+
+
 
 
 * * En este componente como su nombre lo indica, se creó para que el usuario pueda iniciar sesión en el sistema además de que pueda registrarse.

@@ -4,7 +4,7 @@ En esta página se dan las instrucciones de como fue desarrollado la aplicación
 10.0.9
 
 Nota: no olvidar ejecutar el comando 
-´npm install´
+``npm install``
 
 Componentes Usados:
 * [PRIMENG](https://www.primefaces.org/primeng/showcase/#/setup)

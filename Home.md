@@ -14,7 +14,7 @@ Componentes Usados:
 * * Es un loading muy bonito, lo utilicé para indicar que el ngx-infinite-scroll está cargando.
 
 **Componentes creados:**
-* login
+* ### **login**
 * * Componente que me permite iniciar sesión en la aplicación a sí como también registrarme.
 * Servicios usados para el Login
 * * **auth.service.ts**
